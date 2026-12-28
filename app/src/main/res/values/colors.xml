@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="focus_primary">#0F5C4D</color>
+    <color name="focus_surface">#F7F8F5</color>
+    <color name="focus_amber">#C96A1B</color>
+    <color name="focus_dark_bg">#0C1412</color>
+</resources>

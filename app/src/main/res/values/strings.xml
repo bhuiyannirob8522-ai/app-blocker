@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">FocusLock</string>
+    <string name="app_tagline">মনোযোগ ধরে রাখুন, পুরোপুরি অফলাইন</string>
+
+    <!-- Navigation -->
+    <string name="nav_focus">ফোকাস</string>
+    <string name="nav_apps">অ্যাপ</string>
+    <string name="nav_history">ইতিহাস</string>
+    <string name="nav_permissions">অনুমতি</string>
+
+    <!-- Service / Admin descriptions -->
+    <string name="accessibility_service_label">FocusLock অ্যাপ ব্লকার</string>
+    <string name="accessibility_service_description">ফোকাস টাইমার চলাকালীন নির্বাচিত অ্যাপগুলো তাৎক্ষণিকভাবে ব্লক করতে এবং সেটিংস থেকে ফোকাস লক বন্ধ হওয়া রোধ করতে FocusLock অ্যাক্সেসিবিলিটি সার্ভিস ব্যবহার করে। কোনো ব্যক্তিগত তথ্য সংগ্রহ বা ইন্টারনেটে পাঠানো হয় না।</string>
+    <string name="device_admin_label">FocusLock সুরক্ষা</string>
+    <string name="device_admin_description">সক্রিয় ফোকাস টাইমার চলাকালীন FocusLock আনইনস্টল হওয়া থেকে সুরক্ষা দিতে ডিভাইস অ্যাডমিন ব্যবহৃত হয়।</string>
+    <string name="device_admin_disable_warning_active">সতর্কতা: এখন একটি ফোকাস টাইমার চালু আছে! সময় শেষ না হওয়া পর্যন্ত FocusLock সুরক্ষা বন্ধ করা উচিত নয়।</string>
+    <string name="device_admin_disable_warning_idle">FocusLock ডিভাইস অ্যাডমিন বন্ধ করলে ফোকাস সেশন চলাকালীন অ্যাপটি আনইনস্টল থেকে সুরক্ষিত থাকবে না।</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">ফোকাস টাইমার</string>
+    <string name="notification_channel_desc">সক্রিয় ফোকাস সেশনের অবশিষ্ট সময় দেখায়</string>
+    <string name="notification_title_active">FocusLock সক্রিয় আছে</string>
+    <string name="notification_text_remaining">%1$s বাকি • %2$s টি অ্যাপ লক</string>
+    <string name="notification_title_complete">ফোকাস সেশন সম্পন্ন!</string>
+    <string name="notification_text_complete">অভিনন্দন! আপনার %1$s মিনিটের ফোকাস সেশন শেষ হয়েছে।</string>
+
+    <!-- Permission Setup -->
+    <string name="setup_title">প্রয়োজনীয় অনুমতি চালু করুন</string>
+    <string name="setup_subtitle">নির্বাচিত অ্যাপ সঠিকভাবে ব্লক করতে নিচের অনুমতিগুলো প্রয়োজন। সব ডেটা শুধুমাত্র আপনার ফোনেই থাকে।</string>
+    <string name="perm_accessibility_title">অ্যাক্সেসিবিলিটি সার্ভিস</string>
+    <string name="perm_accessibility_badge">প্রয়োজনীয়</string>
+    <string name="perm_accessibility_desc">নির্বাচিত অ্যাপ খোলামাত্রই তাৎক্ষণিকভাবে ব্লক করতে এবং সময় শেষ হওয়ার আগে বন্ধ করা ঠেকাতে প্রয়োজন।</string>
+    <string name="perm_usage_title">ইউজেস অ্যাক্সেস</string>
+    <string name="perm_usage_badge">প্রয়োজনীয়</string>
+    <string name="perm_usage_desc">কোন অ্যাপটি বর্তমানে চালু আছে তা নিখুঁতভাবে শনাক্ত করতে অতিরিক্ত সুরক্ষা স্তর হিসেবে কাজ করে।</string>
+    <string name="perm_admin_title">ডিভাইস অ্যাডমিন</string>
+    <string name="perm_admin_badge">সুরক্ষা</string>
+    <string name="perm_admin_desc">টাইমার চলাকালীন FocusLock আনইনস্টল হওয়া থেকে রক্ষা করে (Android যতটুকু অনুমতি দেয়)।</string>
+    <string name="perm_notif_title">নোটিফিকেশন</string>
+    <string name="perm_notif_badge">প্রস্তাবিত</string>
+    <string name="perm_notif_desc">স্ট্যাটাস বারে অবশিষ্ট ফোকাস সময় দেখাতে এবং ব্যাকগ্রাউন্ডে টাইমার সচল রাখতে সাহায্য করে।</string>
+    <string name="perm_battery_title">ব্যাটারি অপটিমাইজেশন বন্ধ</string>
+    <string name="perm_battery_badge">ঐচ্ছিক</string>
+    <string name="perm_battery_desc">ফোন লম্বা সময় অব্যবহৃত থাকলেও টাইমার যেন বন্ধ না হয় তা নিশ্চিত করে।</string>
+    <string name="perm_status_enabled">চালু আছে</string>
+    <string name="perm_status_disabled">বন্ধ আছে</string>
+    <string name="perm_action_enable">চালু করুন</string>
+    <string name="perm_action_done">সম্পন্ন</string>
+    <string name="perm_continue">এগিয়ে যান</string>
+    <string name="perm_skip_for_now">পরে সেটআপ করব</string>
+    <string name="perm_settings_protection_title">সেটিংস সুরক্ষা</string>
+    <string name="perm_settings_protection_desc">টাইমার চলাকালীন সেটিংস থেকে FocusLock বন্ধ, ফোর্স স্টপ বা আনইনস্টল করার চেষ্টা করলে ব্লক স্ক্রিনে ফিরিয়ে আনবে।</string>
+    <string name="perm_guide_title">গুরুত্বপূর্ণ তথ্য (Android সীমাবদ্ধতা)</string>
+    <string name="perm_guide_body">১. Android 13 বা নতুন সংস্করণে সাইডলোড করা অ্যাপের অ্যাক্সেসিবিলিটি চালু করতে অ্যাপের তথ্য → Restricted settings অনুমোদন করতে হতে পারে।\n২. Device Admin টাইমার চলাকালীন আনইনস্টল রোধ করে, তবে ফোনের সিস্টেম সেফ-মোড বা পূর্ণ রিসেট Android-এর নিজস্ব নিয়ন্ত্রণাধীন।\n৩. FocusLock সম্পূর্ণ অফলাইন — কোনো ইন্টারনেট, বিজ্ঞাপন বা API কী নেই।</string>
+
+    <!-- Focus Home -->
+    <string name="home_ready_label">ফোকাস করতে প্রস্তুত</string>
+    <string name="home_active_badge">লক সক্রিয় আছে</string>
+    <string name="home_remaining_label">বাকি সময়</string>
+    <string name="home_duration_title">সময় নির্ধারণ করুন</string>
+    <string name="home_preset_custom">কাস্টম</string>
+    <string name="home_selected_apps_title">নির্বাচিত অ্যাপ</string>
+    <string name="home_selected_apps_empty">এখনো কোনো অ্যাপ নির্বাচন করা হয়নি</string>
+    <string name="home_selected_apps_action">অ্যাপ বাছাই করুন</string>
+    <string name="home_start_button">ফোকাস শুরু করুন</string>
+    <string name="home_active_note">সময় শেষ না হওয়া পর্যন্ত নির্বাচিত অ্যাপ খোলা যাবে না এবং লক বন্ধ করা যাবে না।</string>
+    <string name="home_active_quote">আপনার মনোযোগই আপনার শক্তি। শান্ত মনে কাজে মনোনিবেশ করুন।</string>
+    <string name="home_ends_at">শেষ হবে: %1$s</string>
+    <string name="home_perm_missing_banner">ব্লকিং সচল করতে %1$s টি প্রয়োজনীয় অনুমতি চালু করুন</string>
+    <string name="home_confirm_title">ফোকাস লক চালু করবেন?</string>
+    <string name="home_confirm_body">%1$s মিনিটের জন্য %2$s টি অ্যাপ লক করা হবে। সময় শেষ না হওয়া পর্যন্ত এগুলো খোলা যাবে না বা সেশন বাতিল করা যাবে না।</string>
+    <string name="home_confirm_positive">লক চালু করুন</string>
+    <string name="home_confirm_cancel">ফিরে যান</string>
+    <string name="home_need_apps_title">প্রথমে অ্যাপ নির্বাচন করুন</string>
+    <string name="home_need_apps_body">ফোকাস সেশন শুরু করতে কমপক্ষে একটি অ্যাপ বেছে নিন যেটি আপনি ব্লক রাখতে চান।</string>
+    <string name="home_need_perm_title">অনুমতি প্রয়োজন</string>
+    <string name="home_need_perm_body">অ্যাপ সঠিকভাবে ব্লক করতে অ্যাক্সেসিবিলিটি সার্ভিস অথবা ইউজেস অ্যাক্সেস চালু করা প্রয়োজন। এখন সেটআপ স্ক্রিনে যেতে চান?</string>
+    <string name="home_need_perm_go">সেটআপে যান</string>
+    <string name="home_offline_pill">১০০% অফলাইন • কোনো বিজ্ঞাপন নেই</string>
+
+    <!-- Custom Timer Dialog -->
+    <string name="custom_timer_title">কাস্টম সময় নির্বাচন</string>
+    <string name="custom_timer_hint">মিনিট লিখুন (১ – ৪৮০)</string>
+    <string name="custom_timer_save">সেট করুন</string>
+    <string name="custom_timer_unit">মিনিট</string>
+
+    <!-- Apps Screen -->
+    <string name="apps_title">অ্যাপ নির্বাচন</string>
+    <string name="apps_subtitle">ফোকাস চলাকালীন যে অ্যাপগুলো ব্লক থাকবে তা বেছে নিন</string>
+    <string name="apps_search_hint">অ্যাপ খুঁজুন...</string>
+    <string name="apps_filter_all">সব অ্যাপ</string>
+    <string name="apps_filter_selected">নির্বাচিত (%1$s)</string>
+    <string name="apps_clear_all">সব মুছুন</string>
+    <string name="apps_locked_banner">টাইমার চলাকালীন অ্যাপ তালিকা পরিবর্তন করা যাবে না।</string>
+    <string name="apps_empty">কোনো অ্যাপ পাওয়া যায়নি</string>
+    <string name="apps_loading">ইনস্টল করা অ্যাপ লোড হচ্ছে...</string>
+
+    <!-- History Screen -->
+    <string name="history_title">ফোকাস ইতিহাস</string>
+    <string name="history_subtitle">আপনার সম্পন্ন করা ফোকাস সেশনের পরিসংখ্যান</string>
+    <string name="history_stat_today">আজ</string>
+    <string name="history_stat_sessions">মোট সেশন</string>
+    <string name="history_stat_total">মোট সময়</string>
+    <string name="history_recent_title">সাম্প্রতিক সেশন</string>
+    <string name="history_empty_title">এখনো কোনো সেশন সম্পন্ন হয়নি</string>
+    <string name="history_empty_desc">আপনার প্রথম ফোকাস সেশন শুরু করুন — এখানে আপনার অগ্রগতি জমা হবে।</string>
+    <string name="history_status_completed">সম্পন্ন</string>
+    <string name="history_blocked_count">%1$s টি অ্যাপ লক ছিল</string>
+
+    <!-- Block Overlay Activity -->
+    <string name="block_title_app">%1$s এখন লক করা আছে</string>
+    <string name="block_title_settings">সেটিংস সুরক্ষা সক্রিয়</string>
+    <string name="block_subtitle_app">আপনার ফোকাস সেশন চলছে। সময় শেষ না হওয়া পর্যন্ত এই অ্যাপটি খোলা যাবে না।</string>
+    <string name="block_subtitle_settings">সক্রিয় ফোকাস সেশন চলাকালীন FocusLock বন্ধ বা আনইনস্টল করা যাবে না।</string>
+    <string name="block_return_home">হোম স্ক্রিনে ফিরুন</string>
+    <string name="block_remaining_hint">অবশিষ্ট ফোকাস সময়</string>
+    <string name="block_cannot_open_early">সময় শেষ হওয়ার আগে খোলা সম্ভব নয়</string>
+
+    <!-- Privacy Badge -->
+    <string name="privacy_card_title">সম্পূর্ণ অফলাইন ও গোপনীয়</string>
+    <string name="privacy_card_body">এই অ্যাপে কোনো ইন্টারনেট অনুমতি, কোনো বিজ্ঞাপন, কোনো ট্র্যাকার বা API কী ব্যবহার করা হয়নি। আপনার সব ডেটা ডিভাইসেই সুরক্ষিত থাকে।</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_focus_shield">FocusLock সুরক্ষা ঢাল</string>
+    <string name="cd_app_icon">অ্যাপ আইকন</string>
+    <string name="cd_clear_search">সার্চ মুছুন</string>
+    <string name="cd_permission_status">অনুমতির অবস্থা</string>
+    <string name="cd_decrease_minutes">সময় কমান</string>
+    <string name="cd_increase_minutes">সময় বাড়ান</string>
+    <string name="cd_locked">লক করা</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "FocusLock",
+  "description": "অফলাইন অ্যাপ ব্লকার ও ফোকাস টাইমার — নির্বাচিত অ্যাপ নির্ধারিত সময়ের জন্য লক রাখুন।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
